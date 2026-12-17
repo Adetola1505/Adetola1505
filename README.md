@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,100:C8A2C8&height=220&section=header&text=Maryam%20Adigun%20Hammed&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Information%20Technology%20%7C%20Data%20Analytics&descAlignY=58&descSize=18" width="100%"/>
 
-# Hi, I'm Maryam (Tola) 👋🏽
+# Hi, I'm Maryam (Adetola) 👋🏽
 
 **Aspiring Data Analyst | IT Professional | Technology Enthusiast**
 
